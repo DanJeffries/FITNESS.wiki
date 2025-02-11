@@ -25,6 +25,4 @@ The FITNESS project documented in this repo represents the genomics axis of this
 
 Since the introductions, hundreds of fish have been sampled from these lakes every year, with both genetic samples and phenotypic information collected for each, to give a time-series of genetic and phenotypic data. The main goal of this project is to track how alleles and phenotypes change through time, and hopefully to match these changes to understand the genetic changes responsible for adaptation to the introduced lakes. As we are doing this across multiple lakes, we will also be able to see if genetic and phenotypic adaptation occurs in reproducible (i.e. predictable) ways among the lakes, or if many paths exist for adaptation to new environments. 
 
-The approach we will take is to first sequence every founder fish that was stocked into every lake, i.e. about 10,000 fish. We will then design a SNP chip with markers that we identify as useful for tracking. This will allow us to genotype hundreds of fish from each lake in each generation after the introduction. From there we 'simple' need to trace allele frequencies and match them to changes in phenotypes. . . . easy! 
-
 
