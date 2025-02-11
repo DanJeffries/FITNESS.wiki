@@ -2,5 +2,5 @@
 
 ## [Home](https://github.com/DanJeffries/FITNESS/wiki)
 
-## Analyses
+## [Analyses](https://github.com/DanJeffries/FITNESS/wiki/Analyses#:~:text=Home-,Analyses,-Contents)
 
