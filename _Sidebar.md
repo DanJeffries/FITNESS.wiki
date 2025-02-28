@@ -4,3 +4,5 @@
 
 ## [Analyses](https://github.com/DanJeffries/FITNESS/wiki/Analyses#:~:text=Home-,Analyses,-Contents)
 
+### Training DeepVariant for Stickleback genomes
+
